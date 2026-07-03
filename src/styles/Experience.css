@@ -1,0 +1,53 @@
+.experience{
+    padding:100px 8%;
+    background:#f8fafc;
+}
+
+.experience h2{
+    text-align:center;
+    font-size:48px;
+    margin-bottom:60px;
+}
+
+.timeline{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.timeline-card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.timeline-card:hover{
+    transform:translateY(-10px);
+}
+
+.year{
+    display:inline-block;
+    padding:8px 16px;
+    background:#2563eb;
+    color:white;
+    border-radius:20px;
+    margin-bottom:15px;
+    font-weight:600;
+}
+
+.timeline-card h3{
+    color:#1e293b;
+    margin-bottom:8px;
+}
+
+.timeline-card h4{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.timeline-card p{
+    color:#555;
+    line-height:1.7;
+}
